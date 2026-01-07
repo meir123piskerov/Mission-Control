@@ -1,0 +1,21 @@
+{
+  "name": "mission-control",
+  "version": "1.0.0",
+  "description": "\"# Mission-Control\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meir123piskerov/Mission-Control.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/meir123piskerov/Mission-Control/issues"
+  },
+  "homepage": "https://github.com/meir123piskerov/Mission-Control#readme"
+}
